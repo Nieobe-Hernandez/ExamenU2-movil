@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "628601418518",
+    "project_id": "pushnotification-2f5dc",
+    "storage_bucket": "pushnotification-2f5dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628601418518:android:250bb2158e4da7575ad637",
+        "android_client_info": {
+          "package_name": "com.example.examen_u2_movil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdA-8ZeuNa0Sknc2y-GxLPY_08kkrc3z4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628601418518:android:a9438a1d9b4181555ad637",
+        "android_client_info": {
+          "package_name": "com.example.pushnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdA-8ZeuNa0Sknc2y-GxLPY_08kkrc3z4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
